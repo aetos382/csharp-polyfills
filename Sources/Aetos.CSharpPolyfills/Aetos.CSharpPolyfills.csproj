@@ -1,20 +1,16 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>netstandard2.0;netstandard2.1;net462;net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>netstandard2.0;netstandard2.1;net47;net8.0;net9.0;net10.0</TargetFrameworks>
     <LangVersion>14</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <EnableDefaultItems>false</EnableDefaultItems>
-  </PropertyGroup>
-
-  <PropertyGroup>
     <IsPackable>true</IsPackable>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <IncludeSymbols>false</IncludeSymbols>
     <DevelopmentDependency>true</DevelopmentDependency>
-    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
-    <NoWarn>$(NoWarn);NU5128</NoWarn>
+    <NoWarn>$(NoWarn);NU5128;IDE0130</NoWarn>
     <NoPackageAnalysis>true</NoPackageAnalysis>
   </PropertyGroup>
 
@@ -40,21 +36,9 @@
 
   <ItemGroup>
     <Compile Include="*.cs" />
-
-    <None Include="*.cs"
-          Pack="true"
-          PackagePath="contentFiles/cs/any/Polyfills/"
-          BuildAction="Compile"
-          CopyToOutput="false"
-          Visible="false" />
-
-    <None Include="Polyfills.editorconfig"
-          Pack="true"
-          PackagePath="contentFiles/cs/any/Polyfills/.editorconfig"
-          Visible="false" />
-
+    <None Include="*.cs" Pack="true" PackagePath="contentFiles/cs/any/Polyfills/" BuildAction="Compile" CopyToOutput="false" Visible="false" />
+    <None Include="Polyfills.editorconfig" Pack="true" PackagePath="contentFiles/cs/any/Polyfills/.editorconfig" Visible="false" />
     <None Include="..\..\README.md" Pack="true" PackagePath="/" />
-
     <None Include="build\Aetos.CSharpPolyfills.targets" Pack="true" PackagePath="build/" />
   </ItemGroup>
 

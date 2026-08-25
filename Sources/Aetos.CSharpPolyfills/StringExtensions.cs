@@ -7,12 +7,9 @@ namespace System;
 [Embedded]
 internal static class StringExtensions
 {
-    extension(string s)
+    public static bool StartsWith(this string s, char c)
     {
-        public bool StartsWith(char c)
-        {
-            return s.Length > 0 && s[0] == c;
-        }
+        return s.Length > 0 && s[0] == c;
     }
 }
 
