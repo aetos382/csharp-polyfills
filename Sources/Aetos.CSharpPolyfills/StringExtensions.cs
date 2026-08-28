@@ -5,7 +5,7 @@ using Microsoft.CodeAnalysis;
 namespace System;
 
 [Embedded]
-internal static class StringExtensions
+internal static partial class StringExtensions
 {
     public static bool StartsWith(this string s, char c)
     {

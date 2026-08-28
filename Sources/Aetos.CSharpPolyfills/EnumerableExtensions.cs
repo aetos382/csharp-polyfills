@@ -5,7 +5,7 @@ using Microsoft.CodeAnalysis;
 namespace System.Linq;
 
 [Embedded]
-internal static class EnumerableExtensions
+internal static partial class EnumerableExtensions
 {
 #if !NET9_0_OR_GREATER
     public static IEnumerable<(int Index, TSource Item)> Index<TSource>(

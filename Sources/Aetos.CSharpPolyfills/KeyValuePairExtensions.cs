@@ -5,7 +5,7 @@ using Microsoft.CodeAnalysis;
 namespace System.Collections.Generic;
 
 [Embedded]
-internal static class KeyValuePairExtensions
+internal static partial class KeyValuePairExtensions
 {
     internal static void Deconstruct<TKey, TValue>(
         this KeyValuePair<TKey, TValue> kvp,

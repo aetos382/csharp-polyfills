@@ -9,7 +9,7 @@ using Microsoft.CodeAnalysis;
 namespace System;
 
 [Embedded]
-internal static class ArgumentOutOfRangeExceptionExtensions
+internal static partial class ArgumentOutOfRangeExceptionExtensions
 {
     extension(ArgumentOutOfRangeException)
     {

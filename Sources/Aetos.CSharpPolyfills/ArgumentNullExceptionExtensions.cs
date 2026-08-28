@@ -8,7 +8,7 @@ using Microsoft.CodeAnalysis;
 namespace System;
 
 [Embedded]
-internal static class ArgumentNullExceptionExtensions
+internal static partial class ArgumentNullExceptionExtensions
 {
     extension(ArgumentNullException)
     {
